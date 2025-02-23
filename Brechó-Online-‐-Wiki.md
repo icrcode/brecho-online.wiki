@@ -4,10 +4,10 @@ Bem-vindo à Wiki do Brechó Online, um projeto educacional desenvolvido para au
 O Brechó Online foi criado com o objetivo de ensinar conceitos básicos de desenvolvimento web de maneira prática e aplicada. O projeto oferece uma estrutura simples, mas bem organizada, permitindo que alunos experimentem a criação e estilização de páginas web.
 
 🚀 Funcionalidades
-Página inicial apresentando o brechó e destaques de produtos.
-Design não (ainda...) responsivo.
-Catálogo de produtos organizado visualmente.
+> * Página inicial apresentando o brechó e destaques de produtos.
+> * Design não (ainda...) responsivo.
+> * Catálogo de produtos organizado visualmente.
 
 🛠️ Tecnologias Utilizadas
-HTML: Estruturação do site.
-CSS: Estilização e responsividade.
+> * HTML: Estruturação do site.
+> * CSS: Estilização e responsividade.
